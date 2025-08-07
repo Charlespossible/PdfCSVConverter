@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WAEC PDF Processor</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 2rem; }
+    .container { max-width: 600px; margin: auto; }
+    input[type="file"] { margin-bottom: 1rem; }
+    .link { margin-top: 1rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Upload WAEC PDF</h1>
+    <input type="file" id="fileInput" accept="application/pdf" />
+    <button id="uploadBtn">Upload</button>
+    <div id="status"></div>
+    <div id="links" class="link"></div>
+  </div>
+  <script src="upload.js"></script>
+</body>
+</html>
